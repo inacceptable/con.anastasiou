@@ -1,275 +1,99 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
-	<head>
-		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<title>Con Anastasiou</title>
-		<meta name="description" content="Con Anastasiou — builder of betabud.cloud and typeflow.cloud, full web apps designed, built and shipped solo with Python, Django and JavaScript.">
-		{% load static %}
-		<link rel="icon" type="image/svg+xml" href="{% static 'images/favicon.svg' %}">
-		<meta property="og:type" content="website">
-		<meta property="og:title" content="Con Anastasiou">
-		<meta property="og:description" content="Builder of betabud.cloud and typeflow.cloud, full web apps designed, built and shipped solo with Python, Django and JavaScript.">
-		<meta name="twitter:card" content="summary">
-		<meta name="theme-color" content="#070810">
-		<link rel="preconnect" href="https://fonts.googleapis.com">
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-		<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-		<link rel="stylesheet" type="text/css" href="{% static 'css/style.css' %}">
-	</head>
-	<body>
-		<a href="#main-content" class="skip-link">Skip to content</a>
-		<div class="grain" aria-hidden="true"></div>
+<html lang="en">
+<head>
+{% load static %}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Con Anastasiou</title>
+<meta name="description" content="Con Anastasiou, builder and climber. betabud.cloud, typeflow.cloud and eDiscovery-Lite, designed, built and shipped solo.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Con Anastasiou">
+<meta property="og:description" content="Builder and climber. Three live apps, designed, built and shipped solo.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#07080f">
+<link rel="icon" type="image/svg+xml" href="{% static 'images/favicon.svg' %}">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
 
-		<nav class="nav">
-			<a href="#home" class="nav-brand">Con Anastasiou</a>
-			<div class="nav-links" id="nav-links">
-				<a href="#work">Work</a>
-				<a href="#skills">Skills</a>
-				<a href="#contact">Contact</a>
-			</div>
-			<div class="nav-controls">
-				<button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle theme">
-					<span id="theme-icon">☀</span>
-				</button>
-				<button id="nav-toggle" class="icon-btn nav-burger" aria-label="Toggle menu">
-					<span></span><span></span><span></span>
-				</button>
-			</div>
-		</nav>
+<header class="bar">
+  <strong>con.anastasiou</strong>
+</header>
 
-		<main id="main-content">
-			<header class="hero" id="home">
-				<div class="hero-glow" aria-hidden="true"></div>
-				<div class="hero-grid" aria-hidden="true"></div>
-				<div class="wrap">
-					<div class="hero-inner">
-						<p class="tag"><span class="dot"></span>Con Anastasiou · solo builder</p>
-						<h1>I build and ship <span class="grad nowrap">full web apps</span>.</h1>
-						<p class="hero-lead">Scripts, tools and complete products — designed, built and shipped on my own. I automate what's slow to do by hand, and use AI to move fast without cutting corners.</p>
-						<div class="hero-meta">
-							<span>3 live products</span>
-							<span>design to deploy</span>
-							<span>any language</span>
-						</div>
-						<div class="hero-links">
-							<span class="mono">Live</span>
-							<a href="https://betabud.cloud" target="_blank" rel="noopener" class="chip">betabud.cloud</a>
-							<a href="https://typeflow.cloud" target="_blank" rel="noopener" class="chip">typeflow.cloud</a>
-							<a href="https://ediscoverylite.solutions" target="_blank" rel="noopener" class="chip">eDiscovery-Lite</a>
-						</div>
-						<div class="socials">
-							<a href="https://github.com/inacceptable" target="_blank" rel="noopener" aria-label="GitHub" class="social-icon">
-								<img src="{% static 'images/github.svg' %}" alt="GitHub">
-							</a>
-							<a href="mailto:con.anastasiou@outlook.com" aria-label="Email" class="social-icon">
-								<img src="{% static 'images/outlook.svg' %}" alt="Email">
-							</a>
-						</div>
-					</div>
-				</div>
-				<a href="#work" class="scroll-cue">Scroll</a>
-			</header>
+<main>
+  <section class="head">
+    <button class="ring" data-story="apps" aria-label="Play my story"><span>CA</span></button>
+    <ul class="stats">
+      <li><b>3</b>apps live</li>
+      <li><b>2</b>boards</li>
+      <li><b>47k</b>climbs indexed</li>
+    </ul>
+  </section>
 
-			<section id="work" class="section">
-				<div class="wrap">
-					<div class="section-head" data-reveal>
-						<span class="mono">01 — Selected work</span>
-						<h2>Three products, live and in use</h2>
-						<p>Each one designed, built and shipped solo — front end, back end, infrastructure and deploy.</p>
-					</div>
+  <section class="bio">
+    <h1>Con Anastasiou</h1>
+    <p class="cat">Builder · climber</p>
+    <p>🧗 climbing stuff<br>
+       💻 I design, build and ship web apps, solo<br>
+       🤖 AI-assisted, so any language is fair game<br>
+       🔗 <a href="https://betabud.cloud" target="_blank" rel="noopener">betabud.cloud</a></p>
+  </section>
 
-					<div class="bento work-bento">
-						<article class="tile" data-reveal>
-							<div class="frame">
-								<div class="frame-bar"><i></i><i></i><i></i><span>betabud.cloud</span></div>
-								<div class="frame-body">
-									<span class="f-badge"><span class="dot"></span>47,000+ climbs indexed</span>
-									<div class="f-list">
-										<span class="f-title">Most-climbed · 40°</span>
-										<div class="f-row"><i>1</i><b>Moon Landing</b><span class="dim">6a / V3</span><span>6,712</span></div>
-										<div class="f-row"><i>2</i><b>Guessing Games</b><span class="dim">6b / V4</span><span>5,490</span></div>
-										<div class="f-row"><i>3</i><b>Half Mast</b><span class="dim">6a / V3</span><span>4,885</span></div>
-									</div>
-								</div>
-							</div>
-							<div class="tile-body">
-								<div class="tile-head">
-									<h3>betabud.cloud</h3>
-									<span class="mono">01 / live</span>
-								</div>
-								<p class="tile-lead">A search engine and logbook for Kilter Board climbs — browse the full catalogue, preview any climb on a rendered board, then push it to the wall's LEDs over Bluetooth.</p>
-								<ul class="feats">
-									<li>Full-text search across 47,000+ climbs, filtered by angle, grade, ascents, rating, setter and benchmark "classics"</li>
-									<li>Every climb rendered on a to-scale board, with holds colour-coded by role and real wall photos where available</li>
-									<li>Sends a climb's hold pattern straight to a physical board's LEDs over Web Bluetooth</li>
-									<li>Personal logbook and custom climb groups, installable as an offline PWA</li>
-								</ul>
-								<div class="stack">
-									<span>Django</span><span>Python</span><span>JavaScript</span><span>Web Bluetooth</span><span>PostgreSQL</span><span>PWA</span>
-								</div>
-								<a href="https://betabud.cloud" target="_blank" rel="noopener" class="tile-link">Visit betabud.cloud</a>
-							</div>
-						</article>
+  <div class="actions">
+    <a href="mailto:con.anastasiou@outlook.com">Message</a>
+    <a href="https://github.com/inacceptable" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.instagram.com/con.climbs/" target="_blank" rel="noopener">con.climbs</a>
+  </div>
 
-						<article class="tile" data-reveal style="--d:80ms">
-							<div class="frame">
-								<div class="frame-bar"><i></i><i></i><i></i><span>typeflow.cloud</span></div>
-								<div class="frame-body">
-									<div class="f-stats">
-										<span class="f-stat"><b>91</b><span>wpm</span></span>
-										<span class="f-stat"><b>96%</b><span>accuracy</span></span>
-									</div>
-									<div class="f-words">beyond among life hand these cook river name think divide chance attack lost play tall dreams</div>
-									<div class="f-list">
-										<span class="f-title">Leaderboard · 60s</span>
-										<div class="f-row"><i>1</i><b>you</b><span class="dim">95.8%</span><span>91</span></div>
-										<div class="f-row"><i>2</i><b>player2</b><span class="dim">90.0%</span><span>63</span></div>
-									</div>
-								</div>
-							</div>
-							<div class="tile-body">
-								<div class="tile-head">
-									<h3>typeflow.cloud</h3>
-									<span class="mono">02 / live</span>
-								</div>
-								<p class="tile-lead">A typing-speed platform with real-time scoring, competitive leaderboards and a full gamified reward economy.</p>
-								<ul class="feats">
-									<li>Real-time WPM &amp; accuracy engine across Words/Quotes modes and 15–120s timers</li>
-									<li>Live, weekly, monthly, all-time and friends leaderboards</li>
-									<li>Earnable currency, unlockable cosmetics, daily challenges and streaks built for retention</li>
-								</ul>
-								<div class="stack">
-									<span>Django</span><span>Python</span><span>JavaScript</span><span>Chart.js</span><span>SQL</span>
-								</div>
-								<a href="https://typeflow.cloud" target="_blank" rel="noopener" class="tile-link">Visit typeflow.cloud</a>
-							</div>
-						</article>
+  <nav class="highlights" aria-label="Highlights">
+    <button data-story="apps"><span class="ring"><span>🚀</span></span>Apps</button>
+    <button data-story="kilter"><span class="ring"><span>💡</span></span>Kilter</button>
+    <button data-story="tension"><span class="ring"><span>🪵</span></span>Tension</button>
+    <button data-story="toolkit"><span class="ring"><span>🧰</span></span>Toolkit</button>
+    <button data-story="work"><span class="ring"><span>🖥️</span></span>Day job</button>
+  </nav>
 
-						<article class="tile" data-reveal style="--d:160ms">
-							<div class="frame">
-								<div class="frame-bar"><i></i><i></i><i></i><span>ediscoverylite.solutions</span></div>
-								<div class="frame-body">
-									<span class="f-badge"><span class="dot"></span>v1.0 · production</span>
-									<div class="f-list">
-										<span class="f-title">What's inside</span>
-										<div class="f-row"><i>1</i><b>Ingest &amp; extract</b><span></span><span class="dim">OCR</span></div>
-										<div class="f-row"><i>2</i><b>Bates &amp; production</b><span></span><span class="dim">PDF</span></div>
-										<div class="f-row"><i>3</i><b>Redaction</b><span></span><span class="dim">burn-in</span></div>
-										<div class="f-row"><i>4</i><b>Audit trail</b><span></span><span class="dim">hash-chain</span></div>
-									</div>
-								</div>
-							</div>
-							<div class="tile-body">
-								<div class="tile-head">
-									<h3>eDiscovery-Lite</h3>
-									<span class="mono">03 / live</span>
-								</div>
-								<p class="tile-lead">A document-review and eDiscovery web app — ingest, redact, code, produce and audit documents, end to end.</p>
-								<ul class="feats">
-									<li>Text extraction from PDFs, images and EMLs with OCR fallback and SHA-256 de-duplication</li>
-									<li>Batch Bates numbering, drag-to-redact with strict burn-in on export</li>
-									<li>Append-only, hash-chained audit trail with per-document chain of custody</li>
-								</ul>
-								<div class="stack">
-									<span>Django</span><span>Python</span><span>JavaScript</span><span>SQL</span>
-								</div>
-								<a href="https://ediscoverylite.solutions" target="_blank" rel="noopener" class="tile-link">Visit ediscoverylite.solutions</a>
-							</div>
-						</article>
-					</div>
-				</div>
-			</section>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-tab="builds">Builds</button>
+    <button role="tab" aria-selected="false" data-tab="climbs">Climbs</button>
+    <button role="tab" aria-selected="false" data-tab="about">About</button>
+  </div>
 
-			<section id="skills" class="section">
-				<div class="wrap">
-					<div class="section-head" data-reveal>
-						<span class="mono">02 — Toolkit</span>
-						<h2>What I work with</h2>
-						<p>A working developer stack, plus the automation and Microsoft 365 background from years in IT.</p>
-					</div>
+  <div class="grid" id="builds"></div>
+  <noscript><p class="note"><a href="https://betabud.cloud">betabud.cloud</a> · <a href="https://typeflow.cloud">typeflow.cloud</a> · <a href="https://ediscoverylite.solutions">eDiscovery-Lite</a></p></noscript>
 
-					<div class="bento skills-bento">
-						<article class="tile s-3" data-reveal>
-							<p class="tile-tag">Stack</p>
-							<div class="logo-row">
-								<img src="{% static 'images/languages/python.svg' %}" title="Python" alt="Python">
-								<img src="{% static 'images/languages/django.svg' %}" title="Django" alt="Django">
-								<img src="{% static 'images/languages/js.svg' %}" title="JavaScript" alt="JavaScript">
-								<img src="{% static 'images/languages/jquery.svg' %}" title="jQuery" alt="jQuery">
-								<img src="{% static 'images/languages/html.svg' %}" title="HTML" alt="HTML">
-								<img src="{% static 'images/languages/css.svg' %}" title="CSS" alt="CSS">
-								<img src="{% static 'images/languages/sql.svg' %}" title="SQL" alt="SQL">
-								<img src="{% static 'images/languages/php.svg' %}" title="PHP" alt="PHP">
-								<img src="{% static 'images/languages/vba.svg' %}" title="VBA" alt="VBA">
-								<img src="{% static 'images/languages/jinja.svg' %}" title="Jinja" alt="Jinja">
-							</div>
-						</article>
+  <div id="climbs" class="note" hidden>
+    <p>🧗 My climbing lives on Instagram: Kilter, Tension and bouldering.</p>
+    <p><a href="https://www.instagram.com/con.climbs/" target="_blank" rel="noopener">Watch on @con.climbs →</a></p>
+  </div>
 
-						<article class="tile s-3" data-reveal style="--d:80ms">
-							<p class="tile-tag">Approach</p>
-							<p class="tile-note">I work solo and ship end to end — AI-assisted for the groundwork, hands-on for the parts that decide whether something's actually good. If a task is slow to do by hand, I'd rather script it once.</p>
-						</article>
+  <div id="about" class="qa" hidden>
+    <div><b>Boards I'm on</b>Kilter and Tension</div>
+    <div><b>Why betabud exists</b>A search engine and logbook for Kilter climbs, built by someone who climbs.</div>
+    <div><b>How I build</b>Solo, end to end. AI for the groundwork, hands-on for the parts that decide whether something is actually good.</div>
+    <div><b>Day job background</b>Microsoft 365 and the digital workplace: Teams, SharePoint, Power Automate, Exchange, Azure AD and Intune, plus ITIL.</div>
+  </div>
+</main>
 
-						<article class="tile s-2" data-reveal>
-							<p class="tile-tag">Automation &amp; AI</p>
-							<div class="taglist">
-								<span>VBA scripting</span>
-								<span>Python scripting</span>
-								<span>AI-assisted coding &amp; debugging</span>
-							</div>
-						</article>
+<dialog id="post" aria-labelledby="pTitle">
+  <div class="p-top"><span id="pTitle"></span><button id="pClose" aria-label="Close">✕</button></div>
+  <div class="p-media" id="pMedia"></div>
+  <div class="p-body">
+    <button class="like" id="like" aria-pressed="false" aria-label="Like">🤍</button>
+    <p id="pText"></p>
+    <a id="pLink" target="_blank" rel="noopener"></a>
+  </div>
+</dialog>
 
-						<article class="tile s-4" data-reveal style="--d:80ms">
-							<p class="tile-tag">Microsoft 365 &amp; digital workplace</p>
-							<div class="taglist">
-								<span>Microsoft Teams</span>
-								<span>SharePoint</span>
-								<span>Power Automate</span>
-								<span>Exchange &amp; Outlook admin</span>
-								<span>Azure AD &amp; Intune</span>
-								<span>ITIL</span>
-								<span>Incident &amp; change management</span>
-								<span>O365 tenant administration</span>
-							</div>
-						</article>
-					</div>
-				</div>
-			</section>
+<dialog id="story" aria-label="Story">
+  <div class="s-wrap">
+    <div class="bars" id="bars"></div>
+    <div class="p-top"><span id="sName"></span><button id="sClose" aria-label="Close">✕</button></div>
+    <div class="s-body" id="sBody"></div>
+  </div>
+</dialog>
 
-			<section id="contact" class="section">
-				<div class="wrap">
-					<div class="contact-inner" data-reveal>
-						<span class="mono">03 — Contact</span>
-						<h2>Let's build something.</h2>
-						<p>The best way to reach me is email, and I'll get back to you quickly.</p>
-						<div class="contact-methods">
-							<a href="mailto:con.anastasiou@outlook.com" class="contact-method">
-								<img src="{% static 'images/outlook.svg' %}" alt="">
-								<span><strong>Email</strong>con.anastasiou@outlook.com</span>
-							</a>
-							<a href="https://github.com/inacceptable" target="_blank" rel="noopener" class="contact-method">
-								<img src="{% static 'images/github.svg' %}" alt="">
-								<span><strong>GitHub</strong>github.com/inacceptable</span>
-							</a>
-						</div>
-					</div>
-				</div>
-			</section>
-		</main>
-
-		<footer class="footer">
-			<div class="wrap">
-				<p>© 2026 Con Anastasiou</p>
-				<nav>
-					<a href="#work">Work</a>
-					<a href="#skills">Skills</a>
-					<a href="#contact">Contact</a>
-				</nav>
-				<p>Built with Django · deployed on GitHub Pages</p>
-			</div>
-		</footer>
-
-		<script src="{% static 'js/app.js' %}"></script>
-	</body>
+<script src="{% static 'js/app.js' %}"></script>
+</body>
 </html>
