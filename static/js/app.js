@@ -1,5 +1,42 @@
 (function () {
   var $ = function (id) { return document.getElementById(id); };
+
+  /* Theme picker (the starting theme is set by the inline script in <head>) */
+  var root = document.documentElement, themeBtn = $('themeBtn'), panel = $('themePanel');
+
+  function paintTheme() {
+    document.querySelectorAll('[data-set-mode]').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.dataset.setMode === root.dataset.mode);
+    });
+    document.querySelectorAll('[data-set-accent]').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.dataset.setAccent === root.dataset.accent);
+    });
+    document.querySelector('meta[name=theme-color]').content = getComputedStyle(root).getPropertyValue('--bg').trim();
+  }
+  function openPanel(open) {
+    panel.hidden = !open;
+    themeBtn.setAttribute('aria-expanded', open);
+  }
+  function choose(key, value) {
+    root.dataset[key] = value;
+    try { localStorage.setItem(key, value); } catch (e) {}
+    paintTheme();
+  }
+
+  themeBtn.addEventListener('click', function () { openPanel(panel.hidden); });
+  panel.addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b) { return; }
+    if (b.dataset.setMode) { choose('mode', b.dataset.setMode); }
+    if (b.dataset.setAccent) { choose('accent', b.dataset.setAccent); }
+  });
+  document.addEventListener('click', function (e) {
+    if (!panel.hidden && !e.target.closest('.theme')) { openPanel(false); }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !panel.hidden) { openPanel(false); themeBtn.focus(); }
+  });
+  paintTheme();
   var lit = { 3: 'f', 10: 'h', 16: 'h', 25: 'h', 31: 'h', 37: 'h', 43: 's', 45: 's' };
 
   function board(tappable) {
